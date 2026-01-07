@@ -9,9 +9,9 @@ const PrivacyPolicy: React.FC = () => {
         {/* Explicit statement in English - prominently at the top */}
         <div className="bg-gray-900 border border-gold p-8 rounded-lg mb-12 shadow-lg">
           <p className="text-white text-lg leading-relaxed text-center font-medium">
-            We respect your privacy and are committed to protecting your personal data.  
-            The information collected, such as your name and phone number, is used solely for the purpose of communication and providing the requested service, 
-            and your data will not be shared with any third party.  
+            We respect your privacy. Any information collected through this form
+            will be used only to contact you regarding this offer and our services.
+            Your data will be handled securely and in accordance with Snapchat advertising policies. 
             <br /><br />
             <strong>By using this advertisement or submitting your information, you agree to this Privacy Policy.</strong>
           </p>
