@@ -1,74 +1,35 @@
-
 import React from 'react';
 
 const PrivacyPolicy: React.FC = () => {
   return (
-    <div className="bg-black min-h-screen pt-40 pb-24 px-4 sm:px-6 lg:px-8">
-      <div className="max-w-4xl mx-auto">
-        <header className="mb-16">
-          <span className="text-gold tracking-[0.5em] text-xs uppercase mb-2">Legal Information</span>
-          <h1 className="font-serif text-5xl mb-6">Privacy Policy</h1>
-          <div className="w-24 h-[1px] bg-gold"></div>
-        </header>
+    <div className="min-h-screen bg-black pt-24 pb-24 px-4">
+      <div className="max-w-3xl mx-auto prose prose-invert">
+        <h1 className="font-serif text-5xl italic text-white mb-12">Privacy Policy</h1>
 
-        <div className="prose prose-invert prose-gold max-w-none text-gray-300 space-y-10 leading-relaxed text-lg font-light">
-          <section>
-            <h2 className="text-2xl text-gold font-serif italic mb-4">1. Commitment to Privacy</h2>
-            <p>
-              At Area Watches (areawatches.com), your privacy is paramount. This policy outlines how we collect, use, and safeguard your personal information when you interact with our luxury platform.
-            </p>
-          </section>
-
-          <section>
-            <h2 className="text-2xl text-gold font-serif italic mb-4">2. Information Collection</h2>
-            <p>
-              We collect information that identifies you ("Personal Data") only when voluntarily provided. This includes:
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Contact details (Name, Email, Phone Number)</li>
-              <li>Delivery and billing addresses</li>
-              <li>Purchase history and collection preferences</li>
-              <li>Engraving and personalization details</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="text-2xl text-gold font-serif italic mb-4">3. Tracking & Targeted Advertising</h2>
-            <p>
-              To provide a sophisticated experience, we utilize advanced tracking technologies including:
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li><strong>Google Analytics:</strong> To understand site usage and improve our digital boutique.</li>
-              <li><strong>Facebook Pixel:</strong> For targeted advertising and remarketing of specific timepieces.</li>
-              <li><strong>Cookies:</strong> To remember your preferences and manage your shopping bag.</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="text-2xl text-gold font-serif italic mb-4">4. Use of Information</h2>
-            <p>
-              Your data is used exclusively to:
-            </p>
-            <ul className="list-disc pl-6 space-y-2">
-              <li>Process and fulfill your luxury acquisitions.</li>
-              <li>Communicate regarding product maintenance and private events.</li>
-              <li>Customize your experience within the Area Watches ecosystem.</li>
-            </ul>
-          </section>
-
-          <section>
-            <h2 className="text-2xl text-gold font-serif italic mb-4">5. Data Security</h2>
-            <p>
-              We implement industry-standard encryption and physical security measures. All transaction details are processed through secure gateways, and we never store raw credit card data on our servers.
-            </p>
-          </section>
-
-          <footer className="pt-12 border-t border-gray-900">
-            <p className="text-sm text-gray-500 uppercase tracking-widest">
-              Last Updated: March 2024. For inquiries: privacy@areawatches.com
-            </p>
-          </footer>
+        {/* Explicit statement in English - prominently at the top */}
+        <div className="bg-gray-900 border border-gold p-8 rounded-lg mb-12 shadow-lg">
+          <p className="text-white text-lg leading-relaxed text-center font-medium">
+            We respect your privacy and are committed to protecting your personal data.  
+            The information collected, such as your name and phone number, is used solely for the purpose of communication and providing the requested service, 
+            and your data will not be shared with any third party.  
+            <br /><br />
+            <strong>By using this advertisement or submitting your information, you agree to this Privacy Policy.</strong>
+          </p>
         </div>
+
+        <p className="text-gray-400 leading-relaxed mb-6">
+          At Area Watches, we respect your privacy and are committed to protecting it. This policy describes how we collect, use, and handle your information.
+        </p>
+
+        <h2 className="text-gold font-serif italic text-2xl mt-12 mb-4">Information We Collect</h2>
+        <p className="text-gray-400 mb-6">
+          We collect information that you provide directly to us, such as when you create an account, make a purchase, or contact our customer support.
+        </p>
+
+        <h2 className="text-gold font-serif italic text-2xl mt-12 mb-4">Security</h2>
+        <p className="text-gray-400 mb-6">
+          We implement a variety of security measures to maintain the safety of your personal information. All sensitive information is transmitted via Secure Socket Layer (SSL) technology.
+        </p>
       </div>
     </div>
   );
